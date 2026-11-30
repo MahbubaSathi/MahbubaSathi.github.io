@@ -1,4 +1,4 @@
-# Mahbuba Sathi — Personal Portfolio
+# Mahbuba Sathi | Personal Portfolio
 
 A responsive personal portfolio built with semantic HTML, modern CSS, and vanilla JavaScript.
 
