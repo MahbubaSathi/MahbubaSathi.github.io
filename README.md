@@ -61,7 +61,8 @@ The design combines a near-black background with purple, teal, and gold accents.
 ```text
 MahbubaSathi.github.io/
 ├── assets/
-│   ├── favicon.svg
+│   ├── favicon-64.png
+│   ├── profile-logo-256.png
 │   ├── mahbuba-sathi-profile-900.jpg
 │   └── og-image.png
 ├── index.html
