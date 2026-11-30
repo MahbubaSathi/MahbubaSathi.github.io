@@ -66,6 +66,9 @@ MahbubaSathi.github.io/
 │   ├── mahbuba-sathi-profile-900.jpg
 │   └── og-image.png
 ├── index.html
+├── 404.html
+├── error.html
+├── offline.html
 ├── styles.css
 ├── script.js
 ├── robots.txt
