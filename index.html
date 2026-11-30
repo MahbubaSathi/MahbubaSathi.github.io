@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Mahbuba Sathi's personal portfolio—web development, open-source projects, and continuous learning." />
+  <meta name="theme-color" content="#090b12" />
+  <meta property="og:title" content="Mahbuba Sathi — Developer Portfolio" />
+  <meta property="og:description" content="Explore my projects, skills, and development journey." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mahbubasathi.github.io/" />
+  <title>Mahbuba Sathi — Developer Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mahbuba Sathi home">
+      <span class="brand-mark">MS</span><span>Mahbuba Sathi</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#focus">Focus</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> Open to learning and collaboration</div>
+        <h1>Building thoughtful<br /><span class="gradient-text">digital experiences.</span></h1>
+        <p class="hero-lead">Hi, I'm <strong>Mahbuba Sathi</strong>—a developer from Bangladesh who enjoys turning ideas into useful, accessible web experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="https://github.com/MahbubaSathi" target="_blank" rel="noreferrer">GitHub profile</a>
+        </div>
+        <div class="hero-meta" aria-label="Highlights">
+          <span>Bangladesh</span><span>Web Development</span><span>Open Source</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Animated developer workspace illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>portfolio.js</span></div>
+          <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Mahbuba Sathi"</span>,
+  location: <span class="code-green">"Bangladesh"</span>,
+  loves: [
+    <span class="code-green">"building"</span>,
+    <span class="code-green">"learning"</span>,
+    <span class="code-green">"open source"</span>
+  ],
+  status: <span class="code-yellow">"growing"</span>
+};</code></pre>
+          <div class="cursor-line"><span>&gt;</span> creating something meaningful<span class="cursor"></span></div>
+        </div>
+        <div class="floating-chip chip-one">&lt;/&gt;</div><div class="floating-chip chip-two">✦</div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-label reveal">01 / About</div>
+      <div class="about-grid">
+        <h2 class="reveal">Curious by nature.<br />Driven by <span class="accent">progress.</span></h2>
+        <div class="about-copy reveal">
+          <p>I'm a passionate learner and developer who loves to build, learn, and share knowledge. My work is guided by curiosity, clarity, and a desire to create experiences that feel useful and welcoming.</p>
+          <p>From Flutter applications to machine-learning experiments, each project is an opportunity to understand a problem deeply and grow through practice.</p>
+        </div>
+      </div>
+      <div class="metrics reveal">
+        <article><strong>04</strong><span>Featured projects</span></article>
+        <article><strong>∞</strong><span>Things to learn</span></article>
+        <article><strong>01</strong><span>Goal: keep growing</span></article>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading reveal"><div><span class="section-label">02 / Selected work</span><h2>Projects with purpose.</h2></div><a href="https://github.com/MahbubaSathi?tab=repositories" target="_blank" rel="noreferrer">View all on GitHub ↗</a></div>
+      <div class="project-grid">
+        <a class="project-card featured reveal" href="https://github.com/MahbubaSathi/house-price-prediction-system" target="_blank" rel="noreferrer">
+          <div class="project-top"><span class="project-index">01</span><span class="project-arrow">↗</span></div>
+          <div><span class="project-type">Machine Learning · Python</span><h3>House Price Prediction System</h3><p>An end-to-end prediction workflow for house prices and Dhaka rent, with Streamlit, testing, reports, and Colab notebooks.</p></div>
+          <div class="tags"><span>Python</span><span>Streamlit</span><span>scikit-learn</span></div>
+        </a>
+        <a class="project-card reveal" href="https://github.com/MahbubaSathi/movieapp2" target="_blank" rel="noreferrer">
+          <div class="project-top"><span class="project-index">02</span><span class="project-arrow">↗</span></div>
+          <div><span class="project-type">Mobile · Flutter</span><h3>Movie &amp; TV Discovery</h3><p>An API-powered Flutter experience with categories, carousels, and detailed content views.</p></div>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>REST API</span></div>
+        </a>
+        <a class="project-card reveal" href="https://github.com/MahbubaSathi/tasks_menegers" target="_blank" rel="noreferrer">
+          <div class="project-top"><span class="project-index">03</span><span class="project-arrow">↗</span></div>
+          <div><span class="project-type">Productivity · Flutter</span><h3>Task Manager</h3><p>A mobile task workflow featuring authentication, API integration, and organized task states.</p></div>
+          <div class="tags"><span>Flutter</span><span>Authentication</span><span>API</span></div>
+        </a>
+        <a class="project-card reveal" href="https://github.com/MahbubaSathi/module9_assignment" target="_blank" rel="noreferrer">
+          <div class="project-top"><span class="project-index">04</span><span class="project-arrow">↗</span></div>
+          <div><span class="project-type">Weather · Flutter</span><h3>Weather Application</h3><p>A focused Flutter app that retrieves and presents weather information through a clean interface.</p></div>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>Weather API</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section focus" id="focus">
+      <div class="section-label reveal">03 / Current focus</div>
+      <div class="focus-grid">
+        <article class="focus-card reveal"><span>01</span><h3>Modern web experiences</h3><p>Responsive interfaces with strong visual hierarchy and thoughtful interaction.</p></article>
+        <article class="focus-card reveal"><span>02</span><h3>Accessible interfaces</h3><p>Experiences designed to be understandable, keyboard-friendly, and inclusive.</p></article>
+        <article class="focus-card reveal"><span>03</span><h3>Maintainable code</h3><p>Clear structure, purposeful naming, and solutions that remain easy to improve.</p></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card reveal">
+        <span class="section-label">04 / Let's connect</span>
+        <h2>Have an idea?<br /><span class="gradient-text">Let's build forward.</span></h2>
+        <p>The best conversations begin with curiosity. Explore my work or connect with me on GitHub.</p>
+        <a class="button button-primary" href="https://github.com/MahbubaSathi" target="_blank" rel="noreferrer">Connect on GitHub <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">MS</span></a><p>Designed and built by Mahbuba Sathi.</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
